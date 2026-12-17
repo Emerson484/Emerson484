@@ -61,7 +61,7 @@ Também estudo outros paradigmas, como o funcional (<b>Haskell</b>) e o lógico 
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [🍅 PopFood](https://github.com/Emerson484/Projeto-Banco-de-dados) | Marketplace de feira livre: API REST com transações, regras de negócio no banco e trabalho em equipe com Pull Requests | Java 21 · Spring Boot · Spring Security Crypto · Maven · PostgreSQL · JDBC · SQL · HTML · CSS · JavaScript · Git · StarUML · pgAdmin |
+| [🍅 PopFood](https://github.com/Emerson484/Popfood) | Marketplace de feira livre: API REST com transações, regras de negócio no banco e trabalho em equipe com Pull Requests | Java 21 · Spring Boot · Spring Security Crypto · Maven · PostgreSQL · JDBC · SQL · HTML · CSS · JavaScript · Git · StarUML · pgAdmin |
 | [📚 Colecionateca](https://github.com/Emerson484/Colecionateca) | Gerenciador de biblioteca pessoal com busca avançada e acompanhamento de leitura | Java · JavaFX |
 | [🌳 Estruturas de Dados](https://github.com/Emerson484/algoritimos-e-estrutura-de-dados) | Listas, pilhas, filas, árvores (AVL, N-ária) e tabelas hash com Generics | Java |
 | [🧩 POO](https://github.com/Emerson484/programacao-orientada-a-objetos) | Encapsulamento, herança e polimorfismo na prática | Java |
@@ -73,7 +73,7 @@ Também estudo outros paradigmas, como o funcional (<b>Haskell</b>) e o lógico 
   <h3>* GitHub Stats *</h3>
   <br>
   <img src="https://github-readme-stats.vercel.app/api?username=Emerson484&hide_title=true&show_icons=true&line_height=25&hide=issues&bg_color=000&title_color=39D353&text_color=FFF&icon_color=39D353&border_color=1b4d2a&border_radius=3" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emerson484&layout=compact&card_width=290&langs_count=5&bg_color=000&title_color=39D353&text_color=8B8B8B&border_color=1b4d2a&border_radius=3&exclude_repo=Projeto-Banco-de-dados" alt="Linguagens mais usadas">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emerson484&layout=compact&card_width=290&langs_count=6&bg_color=000&title_color=39D353&text_color=8B8B8B&border_color=1b4d2a&border_radius=3&hide=html,css,javascript" alt="Linguagens mais usadas">
 </div>
 
 #
