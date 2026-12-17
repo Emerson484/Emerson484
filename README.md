@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Emerson+%F0%9F%91%8B;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%E2%80%A2+UESB;Em+busca+de+est%C3%A1gio+em+back-end+Java" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+Olá+me+chamo+Emerson+%F0%9F%91%8B;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;6%C2%BA+semestre+%E2%80%A2+UESB" alt="Typing SVG">
   </a>
 </div>
 
@@ -9,7 +9,7 @@
 #
 
 <p align="center">
-Estudante de <b>Ciência da Computação</b> na <b>UESB</b> (6º semestre), com foco em <b>back-end Java</b>.
+Estudante do <b>6º semestre</b> de <b>Ciência da Computação</b> na <b>UESB</b>, com foco em <b>back-end Java</b>.
 Desenvolvi em equipe uma API REST com <b>Spring Boot</b> e <b>PostgreSQL</b>, usando transações, regras de negócio no banco e Pull Requests com revisão de código.
 Também estudo outros paradigmas, como o funcional (<b>Haskell</b>) e o lógico (<b>Prolog</b>).
 </p>
