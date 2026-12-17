@@ -39,7 +39,10 @@ Também estudo outros paradigmas, como o funcional (<b>Haskell</b>) e o lógico 
   <img width="8" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git" title="Git" />
   <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="GitHub" title="GitHub" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white">
+    <img src="https://cdn.simpleicons.org/github/181717" height="30" alt="GitHub" title="GitHub" />
+  </picture>
 </div>
 
 <!-- Front-end: descomentar quando aprender
@@ -58,7 +61,7 @@ Também estudo outros paradigmas, como o funcional (<b>Haskell</b>) e o lógico 
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [🍅 PopFood](https://github.com/Emerson484/Projeto-Banco-de-dados) | Marketplace de feira livre: API REST com transações, regras de negócio no banco e trabalho em equipe com Pull Requests | Java 21 · Spring Boot · PostgreSQL · JDBC |
+| [🍅 PopFood](https://github.com/Emerson484/Projeto-Banco-de-dados) | Marketplace de feira livre: API REST com transações, regras de negócio no banco e trabalho em equipe com Pull Requests | Java 21 · Spring Boot · Spring Security Crypto · Maven · PostgreSQL · JDBC · SQL · HTML · CSS · JavaScript · Git · StarUML · pgAdmin |
 | [📚 Colecionateca](https://github.com/Emerson484/Colecionateca) | Gerenciador de biblioteca pessoal com busca avançada e acompanhamento de leitura | Java · JavaFX |
 | [🌳 Estruturas de Dados](https://github.com/Emerson484/algoritimos-e-estrutura-de-dados) | Listas, pilhas, filas, árvores (AVL, N-ária) e tabelas hash com Generics | Java |
 | [🧩 POO](https://github.com/Emerson484/programacao-orientada-a-objetos) | Encapsulamento, herança e polimorfismo na prática | Java |
