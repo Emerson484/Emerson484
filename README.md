@@ -4,9 +4,6 @@
   </a>
 </div>
 
-<img align="center" alt="" src="./src/header.gif">
-
-#
 
 <p align="center">
 Estudante do <b>6º semestre</b> de <b>Ciência da Computação</b> na <b>UESB</b>, com foco em <b>back-end Java</b>.
@@ -16,7 +13,8 @@ Também estudo outros paradigmas, como o funcional (<b>Haskell</b>) e o lógico 
 
 #
 
-<img align="right" alt="" height="190px" src="./src/study.gif">
+<img align="right" alt="" height="150px" src="./src/gif2.gif">
+<img align="right" alt="" height="150px" src="./src/gif1.gif">
 
 <h3 align="left">Conecte-se comigo!</h3>
 
