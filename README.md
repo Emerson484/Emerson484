@@ -1,39 +1,62 @@
-## Hi there 👋
-
-<h1 align="center">Olá, meu nome é Emerson 👋</h1>
-
-<p align="center">
-    Estudante de <b>Ciência da Computação</b> na <b>UESB</b> · 6º semestre<br>
-</p>
-
-<p align="center">
-    <a href="https://www.linkedin.com/in/emerson-jesus-silveira/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Emerson+%F0%9F%91%8B;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%E2%80%A2+UESB;Em+busca+de+est%C3%A1gio+em+back-end+Java" alt="Typing SVG">
   </a>
+</div>
+
+<img align="center" alt="" src="./src/header.gif">
+
+#
+
+<p align="center">
+Estudante de <b>Ciência da Computação</b> na <b>UESB</b> (6º semestre), com foco em <b>back-end Java</b>.
+Desenvolvi em equipe uma API REST com <b>Spring Boot</b> e <b>PostgreSQL</b>, usando transações, regras de negócio no banco e Pull Requests com revisão de código.
+Também estudo outros paradigmas, como o funcional (<b>Haskell</b>) e o lógico (<b>Prolog</b>).
 </p>
 
----
+#
 
-### 🛠️ Tecnologias
+<img align="right" alt="" height="190px" src="./src/study.gif">
 
-**Back-end e banco de dados**<br>
-<img src="https://skillicons.dev/icons?i=java,spring,maven,postgres" alt="Java, Spring Boot, Maven, PostgreSQL">
+<h3 align="left">Conecte-se comigo!</h3>
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=39D353)](https://www.linkedin.com/in/emerson-jesus-silveira/)
+
+<h3 align="left">Minha Stack ~</h3>
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="Java" title="Java" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="30" alt="Spring Boot" title="Spring Boot" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" height="30" alt="Maven" title="Maven" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL" title="PostgreSQL" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="C++" title="C++" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/haskell/haskell-original.svg" height="30" alt="Haskell" title="Haskell" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prolog/prolog-original.svg" height="30" alt="Prolog" title="Prolog" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git" title="Git" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="GitHub" title="GitHub" />
+</div>
 
 <!-- Front-end: descomentar quando aprender
-**Front-end**<br>
-<img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript">
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="CSS" />
+  <img width="8" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" />
+</div>
 -->
 
-**Outras linguagens**<br>
-<img src="https://skillicons.dev/icons?i=cpp,haskell" alt="C++, Haskell">
-<img src="https://img.shields.io/badge/Prolog-E61B23?style=for-the-badge" alt="Prolog" height="40">
+#
 
-**Ferramentas**<br>
-<img src="https://skillicons.dev/icons?i=git,github" alt="Git, GitHub">
-
----
-
-### 📂 Projetos em destaque
+<h3 align="left">📂 Projetos em destaque</h3>
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
@@ -43,11 +66,16 @@
 | [🧩 POO](https://github.com/Emerson484/programacao-orientada-a-objetos) | Encapsulamento, herança e polimorfismo na prática | Java |
 | [λ Programação Declarativa](https://github.com/Emerson484/programacao-declarativa) | Paradigma funcional (recursão, listas, funções de alta ordem) e lógico (listas, corte, `findall`, grafos) | Haskell · Prolog |
 
----
+#
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emerson484&layout=compact&hide_border=true" alt="Linguagens mais usadas">
-</p>
+<div align="center">
+  <h3>* GitHub Stats *</h3>
+  <br>
+  <img src="https://github-readme-stats.vercel.app/api?username=Emerson484&hide_title=true&show_icons=true&line_height=25&hide=issues&bg_color=000&title_color=39D353&text_color=FFF&icon_color=39D353&border_color=1b4d2a&border_radius=3" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emerson484&layout=compact&card_width=290&langs_count=5&bg_color=000&title_color=39D353&text_color=8B8B8B&border_color=1b4d2a&border_radius=3&exclude_repo=Projeto-Banco-de-dados" alt="Linguagens mais usadas">
+</div>
+
+#
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Emerson484/Emerson484/output/github-snake-dark.svg">
