@@ -62,6 +62,7 @@ Também estudo outros paradigmas, como o funcional (<b>Haskell</b>) e o lógico 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [🍅 PopFood](https://github.com/Emerson484/Popfood) | Marketplace de feira livre: API REST com transações, regras de negócio no banco e trabalho em equipe com Pull Requests | Java 21 · Spring Boot · Spring Security Crypto · Maven · PostgreSQL · JDBC · SQL · HTML · CSS · JavaScript · Git · StarUML · pgAdmin |
+| [💬 Chat Cliente-Servidor](LINK-DO-REPO) | Chat com salas em Java usando sockets e threads: um servidor atende vários clientes ao mesmo tempo. Projeto em dupla | Java · Sockets · Threads · TCP |
 | [📚 Colecionateca](https://github.com/Emerson484/Colecionateca) | Gerenciador de biblioteca pessoal com busca avançada e acompanhamento de leitura | Java · JavaFX |
 | [🌳 Estruturas de Dados](https://github.com/Emerson484/algoritimos-e-estrutura-de-dados) | Listas, pilhas, filas, árvores (AVL, N-ária) e tabelas hash com Generics | Java |
 | [🧩 POO](https://github.com/Emerson484/programacao-orientada-a-objetos) | Encapsulamento, herança e polimorfismo na prática | Java |
