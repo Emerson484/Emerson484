@@ -32,6 +32,7 @@ Também estudo outros paradigmas, como o funcional (<b>Haskell</b>) e o lógico 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL" title="PostgreSQL" />
   <img width="8" />
   <img src="https://img.shields.io/badge/SQL-000?style=for-the-badge&logo=databricks&logoColor=39D353" height="30" alt="SQL" title="SQL" />
+  <img width="8" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="C++" title="C++" />
   <img width="8" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/haskell/haskell-original.svg" height="30" alt="Haskell" title="Haskell" />
@@ -63,7 +64,8 @@ Também estudo outros paradigmas, como o funcional (<b>Haskell</b>) e o lógico 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [🍅 PopFood](https://github.com/Emerson484/Popfood) | Marketplace de feira livre: API REST com transações, regras de negócio no banco e trabalho em equipe com Pull Requests | Java 21 · Spring Boot · Spring Security Crypto · Maven · PostgreSQL · JDBC · SQL · HTML · CSS · JavaScript · Git · StarUML · pgAdmin |
-| [💬 Chat Cliente-Servidor](LINK-DO-REPO) | Chat com salas em Java usando sockets e threads: um servidor atende vários clientes ao mesmo tempo. Projeto em dupla | Java · Sockets · Threads · TCP |
+| [💬 Chat Cliente-Servidor](https://github.com/gabriellvz/App-Chat) | Chat com salas em Java usando sockets e threads: um servidor atende vários clientes ao mesmo tempo. Projeto em dupla | Java · Sockets · Threads · TCP |
+| [🧵 Concorrência e SO](https://github.com/Emerson484/concorrencia-e-sistemas-operacionais) | Threads, semáforos, Ticket Lock e problemas clássicos: produtor/consumidor, leitores/escritores, jantar dos filósofos e barbeiro dorminhoco | Java · Threads · Semáforos |
 | [📚 Colecionateca](https://github.com/Emerson484/Colecionateca) | Gerenciador de biblioteca pessoal com busca avançada e acompanhamento de leitura | Java · JavaFX |
 | [🌳 Estruturas de Dados](https://github.com/Emerson484/algoritimos-e-estrutura-de-dados) | Listas, pilhas, filas, árvores (AVL, N-ária) e tabelas hash com Generics | Java |
 | [🧩 POO](https://github.com/Emerson484/programacao-orientada-a-objetos) | Encapsulamento, herança e polimorfismo na prática | Java |
