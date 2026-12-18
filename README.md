@@ -31,6 +31,7 @@ Também estudo outros paradigmas, como o funcional (<b>Haskell</b>) e o lógico 
   <img width="8" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL" title="PostgreSQL" />
   <img width="8" />
+  <img src="https://img.shields.io/badge/SQL-000?style=for-the-badge&logo=databricks&logoColor=39D353" height="30" alt="SQL" title="SQL" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="C++" title="C++" />
   <img width="8" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/haskell/haskell-original.svg" height="30" alt="Haskell" title="Haskell" />
