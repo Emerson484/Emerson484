@@ -19,7 +19,7 @@ Também estudo outros paradigmas, como o funcional (<b>Haskell</b>) e o lógico 
 <h3 align="left">Conecte-se comigo!</h3>
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=39D353)](https://www.linkedin.com/in/emerson-jesus-silveira/)
-
+[![Gmail](https://img.shields.io/badge/-Gmail-000?style=for-the-badge&logo=gmail&logoColor=39D353)](mailto:emersomjesus999@gmail.com)
 <h3 align="left">Minha Stack ~</h3>
 
 <div align="left">
